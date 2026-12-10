@@ -8,10 +8,9 @@
     - 문제에서 요구하는 최종 결과물이 첨부되었는지 확인
         - 중요! 해당 조건을 만족하는 부분을 캡쳐해 근거로 첨부
 
-        ![이미지 첨부](sample_image.png)
-        ![이미지 첨부](b-275023-3.png)
-        ![이미지 첨부](<img width="927" height="593" alt="image" src="https://github.com/user-attachments/assets/a6490d36-f16f-44b3-9f02-b42abfec282c" /># AIFFEL Campus Online Code Peer Review Templete
-)
+        
+        <img width="530" height="253" alt="image" src="https://github.com/user-attachments/assets/e353a72d-e250-4334-b37e-f65437f544ac" />
+        <img width="927" height="593" alt="image" src="https://github.com/user-attachments/assets/a6490d36-f16f-44b3-9f02-b42abfec282c" />
 
     
 - [ ]  **2. 전체 코드에서 가장 핵심적이거나 가장 복잡하고 이해하기 어려운 부분에 작성된 
