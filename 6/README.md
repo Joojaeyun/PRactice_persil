@@ -1,4 +1,4 @@
-# AIFFEL Campus Online Code Peer Review Templete
+<img width="927" height="593" alt="image" src="https://github.com/user-attachments/assets/a6490d36-f16f-44b3-9f02-b42abfec282c" /># AIFFEL Campus Online Code Peer Review Templete
 - 코더 : 고길동
 - 리뷰어 : 강백호
 
@@ -10,7 +10,8 @@
 
         ![이미지 첨부](sample_image.png)
         ![이미지 첨부](b-275023-3.png)
-        ![이미지 첨부](b-27ㅇㄴㄹㄴㅇㄹㅇㄴㄹ5023-3.png)
+        ![이미지 첨부](<img width="927" height="593" alt="image" src="https://github.com/user-attachments/assets/5ca07ea7-856e-4c42-8122-00314055a4da" />
+)
 
     
 - [ ]  **2. 전체 코드에서 가장 핵심적이거나 가장 복잡하고 이해하기 어려운 부분에 작성된 
